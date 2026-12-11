@@ -1,0 +1,2921 @@
+{
+  "date": "2026-12-12",
+  "method": "GitHub repository search; results are unqualified and may include false positives. Profile results restricted to matching owner/repository name. Maintainer repositories excluded. Duplicates within this batch collapsed; reconcile with other queues before publication.",
+  "queries": [
+    {
+      "query": "India in:readme topic:portfolio",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:developer-portfolio",
+      "returned": 100
+    },
+    {
+      "query": "India in:readme topic:portfolio-website",
+      "returned": 100
+    }
+  ],
+  "unique_leads": 260,
+  "records": [
+    {
+      "url": "https://github.com/0xSHSH/shanmukh-sharma-portfolio",
+      "repository": "0xSHSH/shanmukh-sharma-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/11KAlYAN11/Asam-Pavan-Kumar-Reddy",
+      "repository": "11KAlYAN11/Asam-Pavan-Kumar-Reddy",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/29rdx/29rdx",
+      "repository": "29rdx/29rdx",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/5h4d0wn1k/5h4d0wn1k",
+      "repository": "5h4d0wn1k/5h4d0wn1k",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aakash1552005/aakash1552005.github.io",
+      "repository": "aakash1552005/aakash1552005.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aamir306/Data-Science-Portfolio",
+      "repository": "aamir306/Data-Science-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aaravshah1311/Shalibhadra-Traders",
+      "repository": "aaravshah1311/Shalibhadra-Traders",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aaysha16/aaysha16.github.io",
+      "repository": "aaysha16/aaysha16.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AayushK11/Dot-Tech---Folio",
+      "repository": "AayushK11/Dot-Tech---Folio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Abhi-goyal1/Abhi-goyal1",
+      "repository": "Abhi-goyal1/Abhi-goyal1",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abhidadhaniya23/abhi-portfolio",
+      "repository": "abhidadhaniya23/abhi-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abhihirekhan/Abhi-s-Data-Science-Portfolio",
+      "repository": "abhihirekhan/Abhi-s-Data-Science-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Abhikhomane45/Portfolio",
+      "repository": "Abhikhomane45/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Abhishek439dev/Portfolio",
+      "repository": "Abhishek439dev/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/abhishekdh/abhishekdh.github.io",
+      "repository": "abhishekdh/abhishekdh.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AbshkPskr/Data-science-portfolio",
+      "repository": "AbshkPskr/Data-science-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AcidOP/AcidOP",
+      "repository": "AcidOP/AcidOP",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/adnan-bhaldar/adnan-bhaldar",
+      "repository": "adnan-bhaldar/adnan-bhaldar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aggarwalsejal/aggarwalsejal",
+      "repository": "aggarwalsejal/aggarwalsejal",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ahtishamkhan5678/ahtishamkhan5678",
+      "repository": "ahtishamkhan5678/ahtishamkhan5678",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AiTechMrDiwakar/AiTechMrDiwakar",
+      "repository": "AiTechMrDiwakar/AiTechMrDiwakar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Akash-C17/portfolio",
+      "repository": "Akash-C17/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Akash1362000/Akash1362000",
+      "repository": "Akash1362000/Akash1362000",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AkhilRai28/portfolio.github.io",
+      "repository": "AkhilRai28/portfolio.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/akrish4/akrish4",
+      "repository": "akrish4/akrish4",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/alanshijo/alanshijo",
+      "repository": "alanshijo/alanshijo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/alok0770/portfolio",
+      "repository": "alok0770/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/amaansyed27/OSFOLIO",
+      "repository": "amaansyed27/OSFOLIO",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": true,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AmitDeka/amit-portfolio",
+      "repository": "AmitDeka/amit-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Angat-Shah/byangatshah",
+      "repository": "Angat-Shah/byangatshah",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anirban12d/portfolio-2023",
+      "repository": "anirban12d/portfolio-2023",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aniruddhaadak80/Folio-Motion",
+      "repository": "aniruddhaadak80/Folio-Motion",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anishkumar127/anishkumar127",
+      "repository": "anishkumar127/anishkumar127",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ankit-sengupta05/Video-Editor-Portfolio",
+      "repository": "ankit-sengupta05/Video-Editor-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/AnmolSharma29/Portfolio",
+      "repository": "AnmolSharma29/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anshulgupta48/anshulgupta48",
+      "repository": "anshulgupta48/anshulgupta48",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/anshvarshney1502/Portfolio-Blog",
+      "repository": "anshvarshney1502/Portfolio-Blog",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aravindanevaithianadan-design/Aravindane",
+      "repository": "aravindanevaithianadan-design/Aravindane",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/aravindjaimon/portfolio",
+      "repository": "aravindjaimon/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Ares19v/Ares19v",
+      "repository": "Ares19v/Ares19v",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/artakshar/artakshar.github.io",
+      "repository": "artakshar/artakshar.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ARUNAGIRINATHAN-K/arunagirinathank.dev",
+      "repository": "ARUNAGIRINATHAN-K/arunagirinathank.dev",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ArunkumarRamanan/Arunkumar-Venkataramanan",
+      "repository": "ArunkumarRamanan/Arunkumar-Venkataramanan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aryan170911/Aryan170911",
+      "repository": "Aryan170911/Aryan170911",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aryank-dev/portfolio",
+      "repository": "Aryank-dev/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ashankgupta/ashankgupta",
+      "repository": "ashankgupta/ashankgupta",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ashish7802/ashish-portfolio",
+      "repository": "ashish7802/ashish-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Aurokrishnaa/aurokrishnaa-website",
+      "repository": "Aurokrishnaa/aurokrishnaa-website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayushrepos/portfolio",
+      "repository": "ayushrepos/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ayushsoni1010/portfolio",
+      "repository": "ayushsoni1010/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/b4tec/b4tec",
+      "repository": "b4tec/b4tec",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Badal-kumar98/badal-portfolio",
+      "repository": "Badal-kumar98/badal-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/baerozgaarmard/brandforge-media",
+      "repository": "baerozgaarmard/brandforge-media",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Basa2000/04.Portfolio_website",
+      "repository": "Basa2000/04.Portfolio_website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Basit-94/Portfolio",
+      "repository": "Basit-94/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/betaoverflow/project-orsi",
+      "repository": "betaoverflow/project-orsi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bhavishya0922/portfolio",
+      "repository": "bhavishya0922/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/bitzzdev/bitzzdev",
+      "repository": "bitzzdev/bitzzdev",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "ascii",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/BNSUMANTH/BNSUMANTH",
+      "repository": "BNSUMANTH/BNSUMANTH",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/champ96k/champ96k.com",
+      "repository": "champ96k/champ96k.com",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "develop",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/charitra1022/charitra1022",
+      "repository": "charitra1022/charitra1022",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ChinmayKaitade/chinmaykaitade",
+      "repository": "ChinmayKaitade/chinmaykaitade",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/chiragbhoi01/chiragbhoi01",
+      "repository": "chiragbhoi01/chiragbhoi01",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/codedbygunnaj/Deforestration_Detection_In_Western_Ghats_Using_Change_Attention_Network",
+      "repository": "codedbygunnaj/Deforestration_Detection_In_Western_Ghats_Using_Change_Attention_Network",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/CodeWithTanim/CodeWithTanim",
+      "repository": "CodeWithTanim/CodeWithTanim",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/CodeYourCareer/portfolio",
+      "repository": "CodeYourCareer/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Cyber-King-Web/Portfolio",
+      "repository": "Cyber-King-Web/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "portfolio",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dakshp07/dakshp07",
+      "repository": "dakshp07/dakshp07",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/debeshghorui/portfolio",
+      "repository": "debeshghorui/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devang47/simple-portfolio",
+      "repository": "devang47/simple-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "with-GSAP",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devanshupathak9/devanshupathak.tech",
+      "repository": "devanshupathak9/devanshupathak.tech",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devs-in-tech/developer-portfolios",
+      "repository": "devs-in-tech/developer-portfolios",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devshahrukhanwar/shahrukh-anwar",
+      "repository": "devshahrukhanwar/shahrukh-anwar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devtiwari-bit/Websenx",
+      "repository": "devtiwari-bit/Websenx",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/devxbynikhil/nk10nikhildev",
+      "repository": "devxbynikhil/nk10nikhildev",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/dhairyaostwal/portfolio-website",
+      "repository": "dhairyaostwal/portfolio-website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "min-update",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Dhruv-Kushwaha2010/mf_portfolio",
+      "repository": "Dhruv-Kushwaha2010/mf_portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Dipanshu-js/awesome-portfolio-3js",
+      "repository": "Dipanshu-js/awesome-portfolio-3js",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Divyarajsinhsolanki/Divyarajsinhsolanki",
+      "repository": "Divyarajsinhsolanki/Divyarajsinhsolanki",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/elixpo/me.elixpo",
+      "repository": "elixpo/me.elixpo",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/featitx/featitx",
+      "repository": "featitx/featitx",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/FresherMen/FresherMen",
+      "repository": "FresherMen/FresherMen",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/fw21-0395/fw21-0395",
+      "repository": "fw21-0395/fw21-0395",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gaganchauhan1997/hackknow-os",
+      "repository": "gaganchauhan1997/hackknow-os",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/GautamPrajapat-dev/goutamprajapat",
+      "repository": "GautamPrajapat-dev/goutamprajapat",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Geet-Prince/dynamic-portfolio",
+      "repository": "Geet-Prince/dynamic-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ggauravky/Dev-Portfolio",
+      "repository": "ggauravky/Dev-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/gnaad/ifsc",
+      "repository": "gnaad/ifsc",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Govind-553/Portfolio",
+      "repository": "Govind-553/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harshitgupta028/portfolio",
+      "repository": "harshitgupta028/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harshitmeena200515-cyber/developer-projects-hub",
+      "repository": "harshitmeena200515-cyber/developer-projects-hub",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/harshkuwarswami/harsh-frontend-portfolio",
+      "repository": "harshkuwarswami/harsh-frontend-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hemasaivattikuti25/HemasaiVattikuti-Portfolio",
+      "repository": "hemasaivattikuti25/HemasaiVattikuti-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Himanshubisoyi/himanshubisoyi.com",
+      "repository": "Himanshubisoyi/himanshubisoyi.com",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/himanshurajora/himanshurajora",
+      "repository": "himanshurajora/himanshurajora",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/himanvic/himanvic-portfolio",
+      "repository": "himanvic/himanvic-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/himubey/himubey.github.io",
+      "repository": "himubey/himubey.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/hktitof/my-website",
+      "repository": "hktitof/my-website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/HorridHanu/Portfolio",
+      "repository": "HorridHanu/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/icyflame21/icyflame21",
+      "repository": "icyflame21/icyflame21",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/igoropaniuk/stonks-cli",
+      "repository": "igoropaniuk/stonks-cli",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itspyguru/itspyguru",
+      "repository": "itspyguru/itspyguru",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/itsrkmahapatra/Raj_Kishor_Mahapatra",
+      "repository": "itsrkmahapatra/Raj_Kishor_Mahapatra",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jagannadharao8/jagannadharao8.github.io",
+      "repository": "jagannadharao8/jagannadharao8.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jatavscript/ajay-jatav-portfolio",
+      "repository": "jatavscript/ajay-jatav-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jattu8602/jattu8602",
+      "repository": "jattu8602/jattu8602",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Jayant9917/Portfolio",
+      "repository": "Jayant9917/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Jaynil1611/Jaynil1611",
+      "repository": "Jaynil1611/Jaynil1611",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/jisssz/jisssz.github.io",
+      "repository": "jisssz/jisssz.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Jitendra7253/Jitendra7253",
+      "repository": "Jitendra7253/Jitendra7253",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kahkasha17/Portfolio-2.0",
+      "repository": "kahkasha17/Portfolio-2.0",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kanhaprogrammer/kanhaprogrammer",
+      "repository": "kanhaprogrammer/kanhaprogrammer",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kappil-garg/personal-website-ui",
+      "repository": "kappil-garg/personal-website-ui",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Kishor404/Vellco",
+      "repository": "Kishor404/Vellco",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/koushikpuppala/koushikpuppala",
+      "repository": "koushikpuppala/koushikpuppala",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/krishnasahoo11156/krishnaPortfolio",
+      "repository": "krishnasahoo11156/krishnaPortfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/KunalG80/KunalG80",
+      "repository": "KunalG80/KunalG80",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/kvdhanush06/kvdhanush06.github.io",
+      "repository": "kvdhanush06/kvdhanush06.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/LifeOfDevD/LifeOfDevD",
+      "repository": "LifeOfDevD/LifeOfDevD",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/LSUDOKO/Portfolio",
+      "repository": "LSUDOKO/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/machinelearningprodigy/machinelearningprodigy",
+      "repository": "machinelearningprodigy/machinelearningprodigy",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/machumzd/Personal-Portfolio",
+      "repository": "machumzd/Personal-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/madhanio/madhanio",
+      "repository": "madhanio/madhanio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mahak867/ai-projects-hub",
+      "repository": "mahak867/ai-projects-hub",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Mahamadayaz/Mahamadayaz",
+      "repository": "Mahamadayaz/Mahamadayaz",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MaheshMore4321/maheshmore4321.github.io",
+      "repository": "MaheshMore4321/maheshmore4321.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Mayank32935M/3d-portfolio",
+      "repository": "Mayank32935M/3d-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mayurisamanta/mayurisamanta",
+      "repository": "mayurisamanta/mayurisamanta",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/meganathank-dev/meganathank-dev",
+      "repository": "meganathank-dev/meganathank-dev",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MettaSurendhar/MettaSurendhar",
+      "repository": "MettaSurendhar/MettaSurendhar",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Mitesh411/MyResume",
+      "repository": "Mitesh411/MyResume",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/miteshtagadiya/miteshtagadiya",
+      "repository": "miteshtagadiya/miteshtagadiya",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mk-knight23/MK-DevDeck",
+      "repository": "mk-knight23/MK-DevDeck",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mkr-infinity/mkr-infinity.github.io",
+      "repository": "mkr-infinity/mkr-infinity.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mkr-infinity/portfolio-v2",
+      "repository": "mkr-infinity/portfolio-v2",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mohitraj8503/mohitraj8503",
+      "repository": "mohitraj8503/mohitraj8503",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/MuditIsOP/MuditIsOP",
+      "repository": "MuditIsOP/MuditIsOP",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/mvaibhav131/myportfolio",
+      "repository": "mvaibhav131/myportfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NaniToka/toka.portfolio",
+      "repository": "NaniToka/toka.portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NavyaVerma03/NavyaVerma03",
+      "repository": "NavyaVerma03/NavyaVerma03",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/niladri-1/Personal-portfolio",
+      "repository": "niladri-1/Personal-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nilamjyotisharma/nilamjyotisharma",
+      "repository": "nilamjyotisharma/nilamjyotisharma",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Niraj-ToT/portfolio-niraj-",
+      "repository": "Niraj-ToT/portfolio-niraj-",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NishantJLU/NishantJLU",
+      "repository": "NishantJLU/NishantJLU",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nishatayub/Nishat_Ayub",
+      "repository": "nishatayub/Nishat_Ayub",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/NishkarshRaj/NishkarshRaj",
+      "repository": "NishkarshRaj/NishkarshRaj",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nisrulz/nisrulz.github.io",
+      "repository": "nisrulz/nisrulz.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/niteshseram/niteshseram.in",
+      "repository": "niteshseram/niteshseram.in",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/nithiljn/AI_Portfolio",
+      "repository": "nithiljn/AI_Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Nithwin/nithwin_portfolio",
+      "repository": "Nithwin/nithwin_portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/panduthegang/Saas-Portfolio",
+      "repository": "panduthegang/Saas-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/parthongit89/portfolio",
+      "repository": "parthongit89/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/partofcosmos-site/debanjanbiswas",
+      "repository": "partofcosmos-site/debanjanbiswas",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Piyush5784/Piyush5784",
+      "repository": "Piyush5784/Piyush5784",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PiyushDave30/data-analyst-project-portfolio",
+      "repository": "PiyushDave30/data-analyst-project-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Pooja8755/pooja-madarakhandi-portfolio",
+      "repository": "Pooja8755/pooja-madarakhandi-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PRAKALP-PANDE/nittya",
+      "repository": "PRAKALP-PANDE/nittya",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "dev",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pramoth-kj/Portfolio-kj",
+      "repository": "pramoth-kj/Portfolio-kj",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PranavRoy07/pranavroy07.github.io",
+      "repository": "PranavRoy07/pranavroy07.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/pranayesse/home",
+      "repository": "pranayesse/home",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PraneetBose/PraneetBose.github.io",
+      "repository": "PraneetBose/PraneetBose.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Prasanna-Nadrajan/Prasanna-Nadrajan",
+      "repository": "Prasanna-Nadrajan/Prasanna-Nadrajan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prasansecures/portfolio",
+      "repository": "prasansecures/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Praveenkumar-VR/Portfolio",
+      "repository": "Praveenkumar-VR/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PrimeOnPC/parthsingh.webarc.one",
+      "repository": "PrimeOnPC/parthsingh.webarc.one",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PriyanshuKSharma/portfolio_priyanshuksharma",
+      "repository": "PriyanshuKSharma/portfolio_priyanshuksharma",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/prudhvirajstark/portfolio",
+      "repository": "prudhvirajstark/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "Main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PtPrashantTripathi/ptprashanttripathi.github.io",
+      "repository": "PtPrashantTripathi/ptprashanttripathi.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/PtPrashantTripathi/simple-portfolio",
+      "repository": "PtPrashantTripathi/simple-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": true,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RaginiSingh2024/Portfolio",
+      "repository": "RaginiSingh2024/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rahul270903/rahul-r-borkar-portfolio",
+      "repository": "rahul270903/rahul-r-borkar-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajjitlai/rajjitlai",
+      "repository": "rajjitlai/rajjitlai",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajsalonia/rajsalonia",
+      "repository": "rajsalonia/rajsalonia",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rajuramachandra/portfolio",
+      "repository": "rajuramachandra/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rakeshks2k/portfolio",
+      "repository": "rakeshks2k/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rakshachahar/raksha-portfolio",
+      "repository": "rakshachahar/raksha-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rammcodes/Dopefolio",
+      "repository": "rammcodes/Dopefolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ramrs8/ramsundar-portfolio",
+      "repository": "ramrs8/ramsundar-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ravikantmahi/Ravikantmahi",
+      "repository": "ravikantmahi/Ravikantmahi",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/revanthh04/revanth-hms-portfolio",
+      "repository": "revanthh04/revanth-hms-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rishavanand/rishavanand",
+      "repository": "rishavanand/rishavanand",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/RishvinReddy/Resume",
+      "repository": "RishvinReddy/Resume",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Riteshparmar15/RiteshParmar-portfolio",
+      "repository": "Riteshparmar15/RiteshParmar-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ritik-raj-mehta/portfolio",
+      "repository": "ritik-raj-mehta/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Riyakumari-source/portfolio",
+      "repository": "Riyakumari-source/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rl-choudhary/rl-choudhary.github.io",
+      "repository": "rl-choudhary/rl-choudhary.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rolan-r-n-r/RNR",
+      "repository": "rolan-r-n-r/RNR",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ronitgupta138/ronitgupta138",
+      "repository": "ronitgupta138/ronitgupta138",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/rounak0131/rounak-portfolio",
+      "repository": "rounak0131/rounak-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/saad0077-ss/saad00",
+      "repository": "saad0077-ss/saad00",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sagargoswami2001/sagargoswami2001",
+      "repository": "sagargoswami2001/sagargoswami2001",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Saiyam-Sandhir-Jain/Saiyam-Sandhir-Jain",
+      "repository": "Saiyam-Sandhir-Jain/Saiyam-Sandhir-Jain",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Saksham-27-SN/Saksham-27-SN",
+      "repository": "Saksham-27-SN/Saksham-27-SN",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sale-shubham/portfolio",
+      "repository": "sale-shubham/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SamarpanCoder2002/SamarpanCoder2002",
+      "repository": "SamarpanCoder2002/SamarpanCoder2002",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sameer-shekhar/portfolio",
+      "repository": "Sameer-shekhar/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sameer8074/sameer-sahu-portfolio",
+      "repository": "sameer8074/sameer-sahu-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sanidhyy/sanidhyy",
+      "repository": "sanidhyy/sanidhyy",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SAPTARSHI-coder/SAPTARSHI-coder",
+      "repository": "SAPTARSHI-coder/SAPTARSHI-coder",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Satyamsoni-collab/portfolio",
+      "repository": "Satyamsoni-collab/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SBStudio07/Devfolio",
+      "repository": "SBStudio07/Devfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shabber10/Shabber10",
+      "repository": "Shabber10/Shabber10",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shahsagarm/sagarshah.dev",
+      "repository": "shahsagarm/sagarshah.dev",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shishir2405/Shishir2405",
+      "repository": "Shishir2405/Shishir2405",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ShivamSharma3589/portfolio-v1",
+      "repository": "ShivamSharma3589/portfolio-v1",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ShreyasThakur11/ShreyasThakur11.github.io",
+      "repository": "ShreyasThakur11/ShreyasThakur11.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shristirajpoot/Shristirajpoot",
+      "repository": "Shristirajpoot/Shristirajpoot",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Shubhambhadola/Portfolio",
+      "repository": "Shubhambhadola/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shudhanshu-shukla/shudhanshu-shukla.github.io",
+      "repository": "shudhanshu-shukla/shudhanshu-shukla.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/shuence/Shuence_Portfolio",
+      "repository": "shuence/Shuence_Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sidtronic/portfolio",
+      "repository": "sidtronic/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sisi-tarak/portfolio",
+      "repository": "sisi-tarak/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/smilegupta/smilegupta",
+      "repository": "smilegupta/smilegupta",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/somyaranjansahoo6422/somyaranjansahoo6422.github.io",
+      "repository": "somyaranjansahoo6422/somyaranjansahoo6422.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sonu-balagavi15/My_Portfolio",
+      "repository": "sonu-balagavi15/My_Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/soumyajiitt/Portfolio",
+      "repository": "soumyajiitt/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/soumyajiitt/soumyajitbasak.com",
+      "repository": "soumyajiitt/soumyajitbasak.com",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SpaceTesla/bentolio",
+      "repository": "SpaceTesla/bentolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sparrow007/Android-Portfolio",
+      "repository": "sparrow007/Android-Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SriVishalS/-PortfolioWebsite",
+      "repository": "SriVishalS/-PortfolioWebsite",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SSManikandaprabu/S.S-MANIKANDA-PRABU",
+      "repository": "SSManikandaprabu/S.S-MANIKANDA-PRABU",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sudarshandev-llm/sudarshandev-llm",
+      "repository": "sudarshandev-llm/sudarshandev-llm",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/SudarshanDevadiga/sudarshan-portfolio",
+      "repository": "SudarshanDevadiga/sudarshan-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sudharshan1409/Sudharshan1409",
+      "repository": "Sudharshan1409/Sudharshan1409",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sudhirke/learn-react",
+      "repository": "sudhirke/learn-react",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sujalvk888/portfolio-website",
+      "repository": "sujalvk888/portfolio-website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sumitkawale/portfolio",
+      "repository": "sumitkawale/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Sunil56224972/Retro-Green-Ascii-Bio",
+      "repository": "Sunil56224972/Retro-Green-Ascii-Bio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/sushil-kamble/sushil-kamble",
+      "repository": "sushil-kamble/sushil-kamble",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/swapnilbhaye/swapnilbhaye.github.io",
+      "repository": "swapnilbhaye/swapnilbhaye.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/tech-anupam/Portfolio",
+      "repository": "tech-anupam/Portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/THARANESHSELVAM/Personal-Portfolio-Website",
+      "repository": "THARANESHSELVAM/Personal-Portfolio-Website",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/TheKaushikGoswami/thekaushikgoswami.github.io",
+      "repository": "TheKaushikGoswami/thekaushikgoswami.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thenameisbhagavan/Bhagavan",
+      "repository": "thenameisbhagavan/Bhagavan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ThePredictiveDev/Modern-Portfolio-Theory-in-Python",
+      "repository": "ThePredictiveDev/Modern-Portfolio-Theory-in-Python",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/theWhiteWulfy/thewhitewulfy.github.io",
+      "repository": "theWhiteWulfy/thewhitewulfy.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/thisismemukul/thisismemukul",
+      "repository": "thisismemukul/thisismemukul",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/torreyleonard/algotrader",
+      "repository": "torreyleonard/algotrader",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ujjwalpaul005/ujjwalpaul005.github.io",
+      "repository": "ujjwalpaul005/ujjwalpaul005.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/utsanjan/utsanjan",
+      "repository": "utsanjan/utsanjan",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vanshkesarwani/portfolio",
+      "repository": "vanshkesarwani/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Varshithvhegde/Varshithvhegde.github.io",
+      "repository": "Varshithvhegde/Varshithvhegde.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Veerramakrishna/portfolio",
+      "repository": "Veerramakrishna/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/VIJAYAPANDIANT/vijayapandian-t-portfolio",
+      "repository": "VIJAYAPANDIANT/vijayapandian-t-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio",
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/VIJAYAPANDIANT/vj-achievement-universe",
+      "repository": "VIJAYAPANDIANT/vj-achievement-universe",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vijayatechlabs/vvv",
+      "repository": "vijayatechlabs/vvv",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vikas-ukani/vikas-ukani",
+      "repository": "vikas-ukani/vikas-ukani",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vikrantyadav611/vikrantyadav611",
+      "repository": "vikrantyadav611/vikrantyadav611",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/ViplavKhode/portfolio",
+      "repository": "ViplavKhode/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/vshelke/databot",
+      "repository": "vshelke/databot",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/WeMace/Frontend",
+      "repository": "WeMace/Frontend",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/WhisTech/Portfolio-",
+      "repository": "WhisTech/Portfolio-",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/xsourabhsharma/xsourabhsharma.github.io",
+      "repository": "xsourabhsharma/xsourabhsharma.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yashdashrath18/yashdashrath18",
+      "repository": "yashdashrath18/yashdashrath18",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yashfalke77/portfolio",
+      "repository": "yashfalke77/portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "master",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yethikrishna/yethikrishnar.github.io",
+      "repository": "yethikrishna/yethikrishnar.github.io",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Ymu03/y-m-ullas-portfolio",
+      "repository": "Ymu03/y-m-ullas-portfolio",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:developer-portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/Yug-the-pirate-king/Yug-garden",
+      "repository": "Yug-the-pirate-king/Yug-garden",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio-website"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yuvrajnode/resume-main",
+      "repository": "yuvrajnode/resume-main",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    },
+    {
+      "url": "https://github.com/yuvrajnode/yuvrajnode",
+      "repository": "yuvrajnode/yuvrajnode",
+      "status": "discovered",
+      "sources": [
+        "India in:readme topic:portfolio"
+      ],
+      "archived": false,
+      "default_branch": "main",
+      "qualification": "Search hit only; India affiliation, originality and category eligibility not yet established."
+    }
+  ]
+}
