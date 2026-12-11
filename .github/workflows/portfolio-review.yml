@@ -1,0 +1,50 @@
+name: Portfolio viewport evidence
+on:
+  push:
+    branches: ['feat/directory-launch']
+    paths: ['.github/workflows/portfolio-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-review
+  cancel-in-progress: true
+jobs:
+  viewport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - run: python3 -m pip install playwright==1.51.1
+      - run: python3 -m playwright install --with-deps chromium
+      - name: Inspect public candidate websites
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          from playwright.sync_api import sync_playwright
+          sites = ['https://yashh.in/', 'https://www.idrisvohra.me/', 'https://www.devdeepsaha.in/', 'https://rish.monster/', 'https://test.codebyaryan.com/portfolio']
+          pathlib.Path('evidence').mkdir(exist_ok=True)
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for i, url in enumerate(sites):
+                  for width,height in [(1440,900),(390,844)]:
+                      context = browser.new_context(viewport={'width':width,'height':height},accept_downloads=False)
+                      page = context.new_page()
+                      try:
+                          response=page.goto(url,wait_until='domcontentloaded',timeout=25000)
+                          page.wait_for_timeout(1500)
+                          facts=page.evaluate("""() => ({viewport:innerWidth, documentWidth:document.documentElement.scrollWidth, title:document.title, headings:Array.from(document.querySelectorAll('h1,h2')).slice(0,8).map(x=>x.innerText.slice(0,100)), navigationLinks:document.querySelectorAll('nav a').length, links:document.querySelectorAll('a').length})""")
+                          result={'url':url,'final_url':page.url,'http':response.status if response else None,'width':width,'height':height,'facts':facts}
+                          page.screenshot(path=f'evidence/{i}-{width}.png',timeout=10000,animations='disabled')
+                      except Exception as exc:
+                          result={'url':url,'width':width,'height':height,'error':str(exc)[:300]}
+                      print(json.dumps(result),flush=True)
+                      pathlib.Path(f'evidence/{i}-{width}.json').write_text(json.dumps(result,indent=2))
+                      context.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: portfolio-viewport-evidence
+          path: evidence/
+          retention-days: 7
