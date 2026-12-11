@@ -6,7 +6,13 @@ Explore personal websites as concrete examples of design and engineering, with e
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.
+## Creative coding
+
+- [Yashhh](https://yashh.in/) — A creative developer portfolio combining project showcases, learning notes and a mini-game centre. [Evidence](https://yashh.in/).
+
+## Design engineering
+
+- [Devdeep Saha](https://www.devdeepsaha.in/) — A designer-developer portfolio combining a selected-project gallery with documented tools, education and work experience. [Evidence](https://www.devdeepsaha.in/).
 
 ## Contribute
 
