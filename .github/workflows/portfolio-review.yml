@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: true
 jobs:
   viewport:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - run: python3 -m pip install playwright==1.51.1
+      - run: python3 -m pip install playwright==1.66.0
       - run: python3 -m playwright install --with-deps chromium
       - name: Inspect public candidate websites
         run: |
