@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "run": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/48882726239",
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "results": [
+    {
+      "url": "https://yashh.in/",
+      "status": "qualified",
+      "http": 200,
+      "document_widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "url": "https://www.devdeepsaha.in/",
+      "status": "qualified",
+      "http": 200,
+      "document_widths": [
+        1440,
+        390
+      ]
+    },
+    {
+      "url": "https://www.idrisvohra.me/",
+      "status": "unavailable",
+      "error": "ERR_NAME_NOT_RESOLVED"
+    },
+    {
+      "url": "https://rish.monster/",
+      "status": "unavailable",
+      "error": "ERR_SSL_VERSION_OR_CIPHER_MISMATCH"
+    },
+    {
+      "url": "https://test.codebyaryan.com/portfolio",
+      "status": "requires-manual-verification",
+      "http": 200,
+      "document_widths": [
+        1440,
+        390
+      ],
+      "reason": "Test hostname; production canonical website not verified."
+    }
+  ],
+  "limitation": "Automated Chromium checks; screenshots generated as workflow artifacts, not manually visually reviewed. No accessibility or performance score claimed."
+}

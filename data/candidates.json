@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://yashh.in/",
+    "status": "requires-manual-verification",
+    "reason": "Self-states India; creative development and project gallery. Desktop/mobile render pending.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://www.idrisvohra.me/",
+    "status": "requires-manual-verification",
+    "reason": "Self-states India; 3D graphics and project dashboard. Viewport tests pending.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://www.devdeepsaha.in/",
+    "status": "requires-manual-verification",
+    "reason": "Self-states Kolkata and institution; design-engineering portfolio. Viewport tests pending.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://rish.monster/",
+    "status": "requires-manual-verification",
+    "reason": "Self-states India; terminal-style creative developer portfolio. Viewport tests pending.",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "url": "https://test.codebyaryan.com/portfolio",
+    "status": "requires-manual-verification",
+    "reason": "Self-states India; editorial project presentation. Confirm production canonical URL and render both widths.",
+    "checked_on": "2026-12-12"
+  }
+]
