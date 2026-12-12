@@ -14,37 +14,78 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - run: python3 -m pip install playwright==1.66.0
-      - run: python3 -m playwright install --with-deps chromium
-      - name: Inspect public candidate websites
+      - name: Prepare pinned browser tooling (runner Chrome)
+        shell: bash
         run: |
-          python3 - <<'PY'
-          import json, pathlib
+          python3 -m venv "$RUNNER_TEMP/portfolio-venv"
+          "$RUNNER_TEMP/portfolio-venv/bin/python" -m pip install --no-deps --only-binary=:all: playwright==1.57.0 greenlet==3.2.4 pyee==13.0.0 typing-extensions==4.15.0
+          "$RUNNER_TEMP/portfolio-venv/bin/python" -m pip check
+          command -v google-chrome
+          google-chrome --version
+      - name: Inspect bounded public candidate websites
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/portfolio-venv/bin/python" - <<'PY'
+          import json, pathlib, shutil, socket, ipaddress
+          from urllib.parse import urlsplit
+          from functools import lru_cache
           from playwright.sync_api import sync_playwright
-          sites = ['https://yashh.in/', 'https://www.idrisvohra.me/', 'https://www.devdeepsaha.in/', 'https://rish.monster/', 'https://test.codebyaryan.com/portfolio']
-          pathlib.Path('evidence').mkdir(exist_ok=True)
+          sites = ['https://shanmukh-sharma-portfolio.vercel.app/', 'https://aakash1552005.github.io/', 'https://www.abhidadhaniya.com/', 'https://abhishekdh.github.io/', 'https://byangatshah.vercel.app/']
+          out = pathlib.Path('evidence')
+          out.mkdir(exist_ok=True)
+          @lru_cache(maxsize=256)
+          def public_host(host):
+              try:
+                  addresses = [ipaddress.ip_address(x[4][0]) for x in socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)]
+                  return bool(addresses) and all(a.is_global and not a.is_multicast for a in addresses)
+              except (ValueError, OSError):
+                  return False
+          def gate(route):
+              try:
+                  req = route.request
+                  url = urlsplit(req.url)
+                  if (url.scheme == 'https' and url.hostname and url.port in (None,443)
+                          and not url.username and not url.password
+                          and req.method in ('GET','HEAD') and public_host(url.hostname)):
+                      route.continue_()
+                  else:
+                      route.abort()
+              except Exception:
+                  route.abort()
           with sync_playwright() as p:
-              browser = p.chromium.launch()
-              for i, url in enumerate(sites):
+              browser = p.chromium.launch(executable_path=shutil.which('google-chrome'), chromium_sandbox=True)
+              for i,url in enumerate(sites):
                   for width,height in [(1440,900),(390,844)]:
-                      context = browser.new_context(viewport={'width':width,'height':height},accept_downloads=False)
+                      context = browser.new_context(viewport={'width':width,'height':height}, accept_downloads=False, service_workers='block')
+                      context.route('**/*', gate)
+                      context.route_web_socket('**/*', lambda ws: ws.close())
                       page = context.new_page()
+                      errors = []
+                      page.on('pageerror', lambda error: errors.append(type(error).__name__))
+                      result = {'url':url,'width':width,'height':height,'scope':'read-only public navigation; external resources may be blocked; no forms or downloads'}
                       try:
-                          response=page.goto(url,wait_until='domcontentloaded',timeout=25000)
-                          page.wait_for_timeout(1500)
-                          facts=page.evaluate("""() => ({viewport:innerWidth, documentWidth:document.documentElement.scrollWidth, title:document.title, headings:Array.from(document.querySelectorAll('h1,h2')).slice(0,8).map(x=>x.innerText.slice(0,100)), navigationLinks:document.querySelectorAll('nav a').length, links:document.querySelectorAll('a').length})""")
-                          result={'url':url,'final_url':page.url,'http':response.status if response else None,'width':width,'height':height,'facts':facts}
-                          page.screenshot(path=f'evidence/{i}-{width}.png',timeout=10000,animations='disabled')
+                          response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
+                          page.wait_for_timeout(1000)
+                          facts=page.evaluate("""() => ({viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,titlePresent:!!document.title,lang:document.documentElement.lang,headingCount:document.querySelectorAll('h1,h2').length,navigationLinks:document.querySelectorAll('nav a').length,links:document.querySelectorAll('a').length,imagesMissingAlt:document.querySelectorAll('img:not([alt])').length,buttons:document.querySelectorAll('button').length})""")
+                          focus=[]
+                          for _ in range(5):
+                              page.keyboard.press('Tab')
+                              focus.append(page.evaluate("""() => {const e=document.activeElement,s=getComputedStyle(e);return {tag:e.tagName,outline:s.outlineStyle,outlineWidth:s.outlineWidth,visible:!!(e.offsetWidth||e.offsetHeight||e.getClientRects().length)}}"""))
+                          result.update(final_host=urlsplit(page.url).hostname,http=response.status if response else None,facts=facts,focus=focus,page_error_count=len(errors))
                       except Exception as exc:
-                          result={'url':url,'width':width,'height':height,'error':str(exc)[:300]}
+                          result.update(error_type=type(exc).__name__)
+                      finally:
+                          context.close()
                       print(json.dumps(result),flush=True)
-                      pathlib.Path(f'evidence/{i}-{width}.json').write_text(json.dumps(result,indent=2))
-                      context.close()
+                      (out/f'{i}-{width}.json').write_text(json.dumps(result,indent=2))
               browser.close()
+          if len(list(out.glob('*.json'))) != len(sites)*2:
+              raise SystemExit('Incomplete viewport evidence')
           PY
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: portfolio-viewport-evidence
           path: evidence/
           retention-days: 7
+          if-no-files-found: warn
