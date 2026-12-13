@@ -12,7 +12,7 @@ concurrency:
 jobs:
   viewport:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - name: Prepare pinned browser tooling (runner Chrome)
         shell: bash
@@ -30,7 +30,7 @@ jobs:
           from urllib.parse import urlsplit
           from functools import lru_cache
           from playwright.sync_api import sync_playwright
-          sites = ['https://shanmukh-sharma-portfolio.vercel.app/', 'https://aakash1552005.github.io/', 'https://www.abhidadhaniya.com/', 'https://abhishekdh.github.io/', 'https://byangatshah.vercel.app/']
+          sites = ['https://aakash1552005.github.io/', 'https://www.abhidadhaniya.com/', 'https://byangatshah.vercel.app/']
           out = pathlib.Path('evidence')
           out.mkdir(exist_ok=True)
           @lru_cache(maxsize=256)
@@ -67,10 +67,54 @@ jobs:
                           response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
                           page.wait_for_timeout(1000)
                           facts=page.evaluate("""() => ({viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,titlePresent:!!document.title,lang:document.documentElement.lang,headingCount:document.querySelectorAll('h1,h2').length,navigationLinks:document.querySelectorAll('nav a').length,links:document.querySelectorAll('a').length,imagesMissingAlt:document.querySelectorAll('img:not([alt])').length,buttons:document.querySelectorAll('button').length})""")
+                          # Read-only structure audit; never export text, contact data or raw URLs.
+                          structure = page.evaluate("""() => {
+                              const w=innerWidth;
+                              const overflow=Array.from(document.querySelectorAll('body *')).filter(e=>{
+                                const r=e.getBoundingClientRect(),s=getComputedStyle(e);
+                                return r.width>1 && r.height>1 && (r.right>w+2 || r.left < -2) && s.visibility==='visible' && s.display!=='none';
+                              }).slice(0,20).map(e=>({tag:e.tagName,position:getComputedStyle(e).position,rightOverflow:Math.max(0,Math.round(e.getBoundingClientRect().right-w)),leftOverflow:Math.max(0,Math.round(-e.getBoundingClientRect().left))}));
+                              const anchors=Array.from(document.querySelectorAll('a[href]'));
+                              const fragments=anchors.map(a=>a.getAttribute('href')).filter(h=>h.startsWith('#') && h.length>1);
+                              const valid=fragments.filter(h=>{try{return !!document.getElementById(decodeURIComponent(h.slice(1)))}catch{return false}});
+                              return {overflow,fragmentCount:fragments.length,fragmentTargetsFound:valid.length,landmarks:document.querySelectorAll('main,nav,[role=main],[role=navigation]').length,tabbableCandidates:document.querySelectorAll('a[href],button,input,select,textarea,[tabindex="0"]').length};
+                          }""")
+                          result['structure'] = structure
+                          if i == 2:
+                              # Known local-only actions verified against the candidate's published source.
+                              # Suppress every network request after initial navigation; do not follow links or submit forms.
+                              context.route('**/*', lambda route: route.abort())
+                              interaction = {'lock_visible':False,'unlock_keyboard':False,'projects_button_visible':False,'projects_open':False,'close_visible':False,'close_success':False}
+                              unlock=page.get_by_role('button', name='Unlock desktop screen', exact=True)
+                              try:
+                                  interaction['lock_visible']=unlock.is_visible()
+                                  if interaction['lock_visible']:
+                                      unlock.focus()
+                                      unlock.press('Enter',timeout=3000)
+                                      unlock.wait_for(state='hidden',timeout=6000)
+                                      interaction['unlock_keyboard']=True
+                                  projects=page.get_by_role('button',name='Projects',exact=True)
+                                  visible=[projects.nth(j) for j in range(projects.count()) if projects.nth(j).is_visible()]
+                                  interaction['projects_button_visible']=bool(visible)
+                                  if visible:
+                                      visible[0].focus()
+                                      visible[0].press('Enter',timeout=3000)
+                                      page.wait_for_timeout(1000)
+                                      close=page.get_by_role('button',name='Close',exact=True)
+                                      interaction['close_visible']=close.first.is_visible()
+                                      interaction['projects_open']=interaction['close_visible'] and page.get_by_text('Projects',exact=True).count()>0
+                                      if interaction['close_visible']:
+                                          close.first.focus()
+                                          close.first.press('Enter',timeout=3000)
+                                          close.first.wait_for(state='hidden',timeout=5000)
+                                          interaction['close_success']=True
+                              except Exception as exc:
+                                  interaction['error_type']=type(exc).__name__
+                              result['interaction']=interaction
                           focus=[]
-                          for _ in range(5):
+                          for _ in range(12):
                               page.keyboard.press('Tab')
-                              focus.append(page.evaluate("""() => {const e=document.activeElement,s=getComputedStyle(e);return {tag:e.tagName,outline:s.outlineStyle,outlineWidth:s.outlineWidth,visible:!!(e.offsetWidth||e.offsetHeight||e.getClientRects().length)}}"""))
+                              focus.append(page.evaluate("""() => {const e=document.activeElement,s=getComputedStyle(e);return {tag:e.tagName,outline:s.outlineStyle,outlineWidth:s.outlineWidth,focusVisible:e.matches(':focus-visible'),boxShadow:s.boxShadow!=='none',visible:!!(e.offsetWidth||e.offsetHeight||e.getClientRects().length)}}"""))
                           result.update(final_host=urlsplit(page.url).hostname,http=response.status if response else None,facts=facts,focus=focus,page_error_count=len(errors))
                       except Exception as exc:
                           result.update(error_type=type(exc).__name__)
@@ -85,7 +129,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
-          name: portfolio-viewport-evidence
+          name: portfolio-targeted-evidence
           path: evidence/
           retention-days: 7
           if-no-files-found: warn
