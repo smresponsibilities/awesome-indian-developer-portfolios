@@ -26,11 +26,11 @@ jobs:
         shell: bash
         run: |
           "$RUNNER_TEMP/portfolio-venv/bin/python" - <<'PY'
-          import json, pathlib, shutil, socket, ipaddress
-          from urllib.parse import urlsplit
+          import json, pathlib, shutil, socket, ipaddress, http.client, ssl
+          from urllib.parse import urlsplit, urljoin
           from functools import lru_cache
           from playwright.sync_api import sync_playwright
-          sites = ['https://byangatshah.vercel.app/']
+          sites = ['https://harsh-portfolio-build.vercel.app/', 'https://ajay-jatav-portfolio.vercel.app/', 'https://kappilgarg.dev/']
           out = pathlib.Path('evidence')
           out.mkdir(exist_ok=True)
           @lru_cache(maxsize=256)
@@ -52,6 +52,46 @@ jobs:
                       route.abort()
               except Exception:
                   route.abort()
+          # Fixed input URLs, TLS with original hostname, pinned public address.
+          # Never follow redirects or download page bodies in this alias probe.
+          aliases = [
+              'https://www.himubey.in/', 'https://himubey.is-a.dev/', 'https://himubey.github.io/',
+              'https://itsrkmahapatra.qzz.io/', 'https://itsrkmahapatra.github.io/Raj_Kishor_Mahapatra/',
+              'https://portfolio.allkvd.dev/', 'https://kvdhanush06.github.io/'
+          ]
+          class PinnedHTTPS(http.client.HTTPSConnection):
+              def __init__(self, host, address):
+                  super().__init__(host, port=443, timeout=8, context=ssl.create_default_context())
+                  self.address=address
+              def connect(self):
+                  raw=socket.create_connection((self.address,443),self.timeout)
+                  try:
+                      self.sock=self._context.wrap_socket(raw,server_hostname=self.host)
+                  except BaseException:
+                      raw.close()
+                      raise
+          alias_results=[]
+          for url in aliases:
+              result={'alias':url}
+              conn=None
+              try:
+                  parts=urlsplit(url)
+                  addresses=sorted({ipaddress.ip_address(x[4][0]) for x in socket.getaddrinfo(parts.hostname,443,type=socket.SOCK_STREAM)},key=lambda a:(a.version,int(a)))
+                  if not addresses or any(not a.is_global or a.is_multicast for a in addresses):
+                      raise ValueError('Nonpublic address')
+                  conn=PinnedHTTPS(parts.hostname,str(addresses[0]))
+                  conn.request('HEAD',parts.path or '/',headers={'User-Agent':'Directory canonical review','Connection':'close'})
+                  response=conn.getresponse()
+                  location=response.getheader('Location')
+                  dest=urlsplit(urljoin(url,location)) if location else None
+                  result.update(status=response.status,redirect_host=dest.hostname if dest else None,redirect_https=dest.scheme=='https' if dest else None)
+              except Exception as exc:
+                  result['error_type']=type(exc).__name__
+              finally:
+                  if conn: conn.close()
+              alias_results.append(result)
+              print(json.dumps(result),flush=True)
+          (out/'aliases.json').write_text(json.dumps(alias_results,indent=2))
           with sync_playwright() as p:
               browser = p.chromium.launch(executable_path=shutil.which('google-chrome'), chromium_sandbox=True)
               for i,url in enumerate(sites):
@@ -80,50 +120,11 @@ jobs:
                               return {overflow,fragmentCount:fragments.length,fragmentTargetsFound:valid.length,landmarks:document.querySelectorAll('main,nav,[role=main],[role=navigation]').length,tabbableCandidates:document.querySelectorAll('a[href],button,input,select,textarea,[tabindex="0"]').length};
                           }""")
                           result['structure'] = structure
-                          if i == 0:
-                              # Known local-only actions verified against the candidate's published source.
-                              # Suppress every network request after initial navigation; do not follow links or submit forms.
-                              context.route('**/*', lambda route: route.abort())
-                              context.set_offline(True)
-                              interaction = {}
-                              unlock=page.get_by_role('button', name='Unlock desktop screen', exact=True)
-                              projects=page.get_by_role('button',name='Projects',exact=True)
-                              close=page.get_by_role('button',name='Close',exact=True)
-                              def stage(name, fn):
-                                  try:
-                                      interaction[name]={'ok':True,'value':fn()}
-                                  except Exception as exc:
-                                      interaction[name]={'ok':False,'error_type':type(exc).__name__}
-                              def visible_indices(locator):
-                                  return [j for j in range(locator.count()) if locator.nth(j).is_visible()]
-                              def keyboard_activate(locator):
-                                  locator.focus(timeout=3000)
-                                  focused=locator.evaluate('(e) => document.activeElement === e')
-                                  if not focused:
-                                      raise RuntimeError('Target did not receive focus')
-                                  # Send to the keyboard instead of re-resolving a locator
-                                  # that can detach while its own key handler runs.
-                                  page.keyboard.press('Enter')
-                                  return focused
-                              stage('lock_initial_visible',lambda:unlock.is_visible())
-                              if interaction['lock_initial_visible'].get('value'):
-                                  stage('unlock_key_dispatch',lambda:keyboard_activate(unlock))
-                              stage('lock_detached',lambda:unlock.wait_for(state='detached',timeout=12000))
-                              stage('lock_count_after',lambda:unlock.count())
-                              stage('project_control_wait',lambda:projects.first.wait_for(state='attached',timeout=8000))
-                              stage('project_visible_count',lambda:len(visible_indices(projects)))
-                              visible=visible_indices(projects)
-                              if interaction['lock_count_after'].get('value')==0 and visible:
-                                  stage('project_key_dispatch',lambda:keyboard_activate(projects.nth(visible[0])))
-                                  stage('close_control_wait',lambda:close.first.wait_for(state='visible',timeout=8000))
-                                  stage('close_visible_count',lambda:len(visible_indices(close)))
-                                  stage('project_label_count',lambda:page.get_by_text('Projects',exact=True).count())
-                                  choices=visible_indices(close)
-                                  if len(choices)==1:
-                                      stage('close_key_dispatch',lambda:keyboard_activate(close.nth(choices[0])))
-                                      stage('close_hidden',lambda:close.wait_for(state='hidden',timeout=8000))
-                              result['interaction']=interaction
-                              result['post_interaction']=page.evaluate("""() => ({buttons:document.querySelectorAll('button').length,links:document.querySelectorAll('a[href]').length,documentWidth:document.documentElement.scrollWidth})""")
+                          # Inspect only the canonical host, not query strings or page text.
+                          canonical=page.locator('link[rel="canonical"]').first
+                          result['canonical_host']=urlsplit(urljoin(page.url,canonical.get_attribute('href') or '')).hostname if canonical.count() else None
+                          context.route('**/*', lambda route: route.abort())
+                          context.set_offline(True)
                           focus=[]
                           for _ in range(12):
                               page.keyboard.press('Tab')
@@ -136,13 +137,13 @@ jobs:
                       print(json.dumps(result),flush=True)
                       (out/f'{i}-{width}.json').write_text(json.dumps(result,indent=2))
               browser.close()
-          if len(list(out.glob('*.json'))) != len(sites)*2:
+          if len(list(out.glob('*-*.json'))) != len(sites)*2 or len(alias_results) != len(aliases):
               raise SystemExit('Incomplete viewport evidence')
           PY
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
-          name: portfolio-staged-unlock-evidence
+          name: portfolio-priority-viewport-evidence
           path: evidence/
           retention-days: 7
           if-no-files-found: warn
