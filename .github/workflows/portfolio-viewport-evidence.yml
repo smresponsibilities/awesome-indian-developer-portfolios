@@ -6,7 +6,7 @@ on:
 permissions: {}
 jobs:
   viewport-review:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - name: Install pinned browser test driver
