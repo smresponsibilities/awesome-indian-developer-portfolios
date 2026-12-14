@@ -9,7 +9,7 @@ import urllib.request
 MARKER = "<!-- directory-trusted-review:v1 -->"
 BOT = "github-actions[bot]"
 SHA = re.compile(r"[0-9a-f]{40}")
-REPO = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
+REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
 MESSAGES = {
     "TRUST001": "Review data or Git objects could not be verified. Check the merge ref and valid JSON; ask a maintainer if unresolved.",
     "TRUST002": "Unexpected review path. Use only the documented catalog paths.",
@@ -81,7 +81,8 @@ def message(status, code, head):
 
 
 def reconcile(api, repo, number, base, head, status, code=""):
-    if not REPO.fullmatch(repo) or type(number) is not int or not 0 < number < 2**31:
+    if (not isinstance(repo, str) or not REPO.fullmatch(repo) or repo.split("/")[1] in (".", "..")
+            or type(number) is not int or not 0 < number < 2**31):
         raise Unavailable("Invalid repository or PR identity")
     if not SHA.fullmatch(base) or not SHA.fullmatch(head):
         raise Unavailable("Invalid commit identity")
@@ -108,6 +109,8 @@ def reconcile(api, repo, number, base, head, status, code=""):
             if not isinstance(item, dict):
                 raise Unavailable("Invalid comment record")
             user = item.get("user") or {}
+            if not isinstance(user, dict):
+                raise Unavailable("Invalid comment author")
             body = item.get("body")
             if user.get("login") == BOT and user.get("type") == "Bot" and isinstance(body, str) and body.startswith(MARKER + "\n"):
                 ident = item.get("id")
