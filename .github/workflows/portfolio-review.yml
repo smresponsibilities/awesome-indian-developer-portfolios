@@ -30,7 +30,7 @@ jobs:
           from urllib.parse import urlsplit, urljoin
           from functools import lru_cache
           from playwright.sync_api import sync_playwright
-          sites = ['https://harsh-portfolio-build.vercel.app/', 'https://ajay-jatav-portfolio.vercel.app/', 'https://kappilgarg.dev/']
+          sites = ["https://ronitgupta138.github.io/","https://niteshseram.in/","https://rolan-rnr.netlify.app/","https://sagarshah.dev/","https://www.ayushsoni1010.com/","https://aravindjaimon.com/","https://priyanshuksharma.github.io/portfolio_priyanshuksharma/"]
           out = pathlib.Path('evidence')
           out.mkdir(exist_ok=True)
           @lru_cache(maxsize=256)
@@ -54,11 +54,7 @@ jobs:
                   route.abort()
           # Fixed input URLs, TLS with original hostname, pinned public address.
           # Never follow redirects or download page bodies in this alias probe.
-          aliases = [
-              'https://www.himubey.in/', 'https://himubey.is-a.dev/', 'https://himubey.github.io/',
-              'https://itsrkmahapatra.qzz.io/', 'https://itsrkmahapatra.github.io/Raj_Kishor_Mahapatra/',
-              'https://portfolio.allkvd.dev/', 'https://kvdhanush06.github.io/'
-          ]
+          aliases = []
           class PinnedHTTPS(http.client.HTTPSConnection):
               def __init__(self, host, address):
                   super().__init__(host, port=443, timeout=8, context=ssl.create_default_context())
