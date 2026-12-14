@@ -59,3 +59,7 @@ Authenticated source reads: Developer Portfolios README blob b9cc9bc8b90dd4cc931
 | Total | 1900 | 1731 |
 
 All 1900 comparison URL strings distinct; 1731 overlap (91.11% of comparison URLs), 169 unmatched, exact-string union 2310. No inference about copying direction or ownership. Canonical normalization not completed; no live requests to 2310 sites. Counts must not be summed as independent people or usable sites. Keep independent candidate evidence, original content, explicit affiliation, neutral ordering, no compulsory backlinks or personal contact collection, and human approval. Respect other directories' submission policies; no external actions.
+
+## 2026-12-14 — Conservative URL normalization (batch 46)
+
+Re-read the identical eight source blobs from batch 45. A limited HTTP(S) URL parser lowercases host and scheme, removes the corresponding default port, and maps an empty root path to slash; it preserves path case, non-root trailing slashes, queries and fragments. It excludes non-matching inputs rather than inventing keys. 2141/2141 upstream and 1898/1900 comparison URLs parsed; 1732 distinct keys overlap, union 2307, overlap 91.25% of parsed comparison keys. A separate heuristic ignoring scheme and trailing slash yielded the same counts. This is lexical normalization only, not canonical link, redirect or ownership verification. Two excluded inputs need manual review; exact-string figures in batch 45 remain valid. No contact data or entries imported.
