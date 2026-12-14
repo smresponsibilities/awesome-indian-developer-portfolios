@@ -1,0 +1,67 @@
+name: Portfolio viewport evidence (temporary pilot)
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/portfolio-viewport-evidence.yml'
+permissions: {}
+jobs:
+  viewport-review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Install pinned browser test driver
+        shell: bash
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/portfolio-review"
+          cd "$RUNNER_TEMP/portfolio-review"
+          npm install --ignore-scripts --no-audit --no-fund --save-exact playwright@1.58.2
+          ./node_modules/.bin/playwright install chromium
+      - name: Measure public portfolio pages without interaction or data submission
+        shell: bash
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/portfolio-review"
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--disable-dev-shm-usage']});
+            const targets=["https://himanvic.pages.dev/","https://itsrkmahapatra.qzz.io/","https://jagannadharao8.github.io/","https://portfolio-2-0-iota-beryl.vercel.app/","https://portfolio.allkvd.dev/","https://shubhamsutar.online/","https://sudharshan.in/","https://vishalmishra.vercel.app/work"];
+            for(const requested of targets){
+              for(const [width,height] of [[1440,900],[390,844]]){
+                const context=await browser.newContext({viewport:{width,height},serviceWorkers:'block',acceptDownloads:false,permissions:[]});
+                const page=await context.newPage();
+                let errors=0,failed=0;
+                page.on('pageerror',()=>errors++);
+                page.on('requestfailed',()=>failed++);
+                await context.route('**/*',route=>{
+                  const req=route.request();
+                  if(!['GET','HEAD'].includes(req.method())||!/^https?:/.test(req.url())) return route.abort();
+                  return route.continue();
+                });
+                let result={requested,width,height};
+                try{
+                  const res=await page.goto(requested,{waitUntil:'domcontentloaded',timeout:25000});
+                  await page.waitForTimeout(2200);
+                  const observed=await page.evaluate(()=>{
+                    const visible=e=>!!(e.getClientRects().length)&&getComputedStyle(e).visibility!=='hidden'&&getComputedStyle(e).display!=='none';
+                    const links=Array.from(document.querySelectorAll('a[href]')).filter(visible);
+                    const canonical=document.querySelector('link[rel="canonical"]')?.getAttribute('href')||null;
+                    return {title:document.title.slice(0,160),canonical,lang:document.documentElement.lang,innerWidth,scrollWidth:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length,h2:document.querySelectorAll('h2').length,visibleLinks:links.length,images:document.images.length,imagesMissingAlt:Array.from(document.images).filter(i=>!i.hasAttribute('alt')).length,mainLandmarks:document.querySelectorAll('main,[role="main"]').length,bodyTextLength:document.body?.innerText?.length||0,loadingIndicator:/^\s*(loading|please wait)[.!…\s]*$/i.test(document.body?.innerText||'')};
+                  });
+                  const focus=[];
+                  for(let i=0;i<8;i++){
+                    await page.keyboard.press('Tab');
+                    focus.push(await page.evaluate(()=>{const e=document.activeElement;if(!e||e===document.body)return false;const s=getComputedStyle(e);return (s.outlineStyle!=='none'&&parseFloat(s.outlineWidth)>0)||s.boxShadow!=='none';}));
+                  }
+                  // Capture viewport in memory only: do not retain or publish contact-bearing images.
+                  const screenshot=await page.screenshot({timeout:10000});
+                  Object.assign(result,{status:res?.status()??null,finalUrl:page.url(),...observed,horizontalOverflow:observed.scrollWidth>width+1,focusSamples:focus.length,focusIndicatorSamples:focus.filter(Boolean).length,screenshotBytes:screenshot.length,errors,failedRequests:failed});
+                }catch(e){result.error=String(e).slice(0,180);}
+                console.log(JSON.stringify(result));
+                await context.close();
+              }
+            }
+            await browser.close();
+          })().catch(e=>{console.error(String(e));process.exitCode=1});
+          JS
