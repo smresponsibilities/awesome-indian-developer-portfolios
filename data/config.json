@@ -1,0 +1,34 @@
+{
+  "title": "Indian Developer Portfolios",
+  "purpose": "Explore personal websites as concrete examples of design and engineering, with explicit review of desktop and mobile behavior.",
+  "categories": [
+    "Minimalist portfolios",
+    "Interactive portfolios",
+    "Terminal-inspired websites",
+    "Creative coding",
+    "Three-dimensional experiences",
+    "Design engineering",
+    "Research portfolios",
+    "Technical blogs",
+    "Student portfolios",
+    "Accessible and performance-oriented websites"
+  ],
+  "kind": "portfolios",
+  "required_fields": [
+    "name",
+    "category",
+    "url",
+    "primary_source",
+    "affiliation_source",
+    "affiliation_evidence",
+    "description",
+    "verified_on",
+    "status",
+    "metadata"
+  ],
+  "metadata_fields": [
+    "desktop_review",
+    "mobile_review",
+    "technology_evidence"
+  ]
+}
