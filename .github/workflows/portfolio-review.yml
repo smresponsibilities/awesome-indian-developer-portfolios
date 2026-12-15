@@ -1,16 +1,19 @@
 name: Portfolio viewport evidence
 on:
-  push:
-    branches: ['feat/directory-launch']
-    paths: ['.github/workflows/portfolio-review.yml']
   workflow_dispatch:
-permissions:
-  contents: read
+    inputs:
+      confirm_external_review:
+        description: 'Confirm a new read-only review of the seven fixed public sites'
+        required: true
+        type: boolean
+        default: false
+permissions: {}
 concurrency:
   group: portfolio-review
   cancel-in-progress: true
 jobs:
   viewport:
+    if: ${{ inputs.confirm_external_review == true }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
