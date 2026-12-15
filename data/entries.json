@@ -1,38 +1,25 @@
 [
   {
-    "name": "Yashhh",
-    "category": "Creative coding",
-    "url": "https://yashh.in/",
-    "primary_source": "https://yashh.in/",
-    "affiliation_source": "https://yashh.in/",
-    "affiliation_evidence": "Personal website identifies India; public search-indexed page corroborates.",
-    "description": "A creative developer portfolio combining project showcases, learning notes and a mini-game centre.",
-    "verified_on": "2026-12-12",
+    "name": "Nitesh Seram",
+    "category": "Technical blogs",
+    "url": "https://niteshseram.in/",
+    "primary_source": "https://niteshseram.in/",
+    "affiliation_source": "https://niteshseram.in/",
+    "affiliation_evidence": "Portfolio and source README self-state Assam, India.",
+    "description": "Personal website with technical articles built using Next.js, Tailwind CSS and MDX.",
+    "verified_on": "2026-12-15",
     "status": "documented",
     "metadata": {
-      "desktop_review": "Chromium 1440×900: HTTP 200; document width 1440; 14 navigation links; 37 links. Automated inspection, not visual or accessibility certification.",
-      "mobile_review": "Chromium 390×844: HTTP 200; document width 390. No document-level horizontal overflow detected. https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/48882726239",
-      "technology_evidence": "Public page headings and links inspected; framework and source repository not independently established.",
-      "source_repository": "not verified",
-      "browser_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/48882726239"
-    }
-  },
-  {
-    "name": "Devdeep Saha",
-    "category": "Design engineering",
-    "url": "https://www.devdeepsaha.in/",
-    "primary_source": "https://www.devdeepsaha.in/",
-    "affiliation_source": "https://www.devdeepsaha.in/",
-    "affiliation_evidence": "Personal website identifies Kolkata, India; public search-indexed page corroborates.",
-    "description": "A designer-developer portfolio combining a selected-project gallery with documented tools, education and work experience.",
-    "verified_on": "2026-12-12",
-    "status": "documented",
-    "metadata": {
-      "desktop_review": "Chromium 1440×900: HTTP 200; document width 1440; 0 navigation links; 59 links. Automated inspection, not visual or accessibility certification.",
-      "mobile_review": "Chromium 390×844: HTTP 200; document width 390. No document-level horizontal overflow detected. https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/48882726239",
-      "technology_evidence": "Public page headings and links inspected; framework and source repository not independently established.",
-      "source_repository": "not verified",
-      "browser_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/48882726239"
-    }
+      "desktop_review": "Hosted Chromium review at 1440px returned HTTP 200 with no horizontal document overflow. Automated observation, not visual certification.",
+      "mobile_review": "Hosted Chromium review at 390px returned HTTP 200 with no horizontal document overflow. Automated observation, not visual certification.",
+      "technology_evidence": "Public repository describes Next.js, Tailwind CSS and MDX.",
+      "source_repository": "https://github.com/niteshseram/niteshseram.in",
+      "browser_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/49392089844",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/2#issuecomment-7736456067"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/2#issuecomment-7736456067",
+      "https://github.com/niteshseram/niteshseram.in"
+    ]
   }
 ]
