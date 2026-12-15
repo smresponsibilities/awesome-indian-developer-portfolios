@@ -21,5 +21,53 @@
       "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/2#issuecomment-7736456067",
       "https://github.com/niteshseram/niteshseram.in"
     ]
+  },
+  {
+    "name": "Ronit Gupta",
+    "category": "Interactive portfolios",
+    "url": "https://ronitgupta138.github.io/",
+    "primary_source": "https://ronitgupta138.github.io/",
+    "affiliation_source": "https://ronitgupta138.github.io/",
+    "affiliation_evidence": "Portfolio self-states Kolkata college affiliation.",
+    "description": "Systems engineering portfolio with interactive algorithm demonstrations and project links.",
+    "verified_on": "2026-12-15",
+    "status": "documented",
+    "metadata": {
+      "desktop_review": "Hosted Chromium at 1440px: HTTP 200 and no document horizontal overflow; not visual certification.",
+      "mobile_review": "Hosted Chromium at 390px: HTTP 200 and no document horizontal overflow; not visual certification.",
+      "technology_evidence": "Public portfolio source and HTML inspected; simulator behavior not executed.",
+      "source_repository": "https://github.com/ronitgupta138/ronitgupta138",
+      "browser_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/49392089844",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/4#issuecomment-7738572554"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/4#issuecomment-7738572554",
+      "https://github.com/ronitgupta138/ronitgupta138",
+      "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/49392089844"
+    ]
+  },
+  {
+    "name": "Rolan Lobo",
+    "category": "Design engineering",
+    "url": "https://rolan-rnr.netlify.app/",
+    "primary_source": "https://rolan-rnr.netlify.app/",
+    "affiliation_source": "https://rolan-rnr.netlify.app/",
+    "affiliation_evidence": "Portfolio self-states Karnataka, India.",
+    "description": "Personal portfolio with systems and application project case studies and technical writing.",
+    "verified_on": "2026-12-15",
+    "status": "documented",
+    "metadata": {
+      "desktop_review": "Hosted Chromium at 1440px: HTTP 200 and no document horizontal overflow; not visual certification.",
+      "mobile_review": "Hosted Chromium at 390px: HTTP 200 and no document horizontal overflow; not visual certification.",
+      "technology_evidence": "Source repository and documented portfolio structure inspected; originality claim not independently proved.",
+      "source_repository": "https://github.com/rolan-r-n-r/RNR",
+      "browser_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/49392089844",
+      "consent_evidence": "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/3#issuecomment-7739018557"
+    },
+    "sources": [
+      "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/3#issuecomment-7739018557",
+      "https://github.com/rolan-r-n-r/RNR",
+      "https://github.com/smresponsibilities/awesome-indian-developer-portfolios/actions/runs/49392089844"
+    ]
   }
 ]
