@@ -6,9 +6,7 @@ Explore personal websites as concrete examples of design and engineering, with e
 
 Only categories with documented entries appear below. [Research queue](data/candidates.json) is not a published listing.
 
-## Technical blogs
-
-- [Nitesh Seram](https://niteshseram.in/) — Personal website with technical articles built using Next.js, Tailwind CSS and MDX. [Evidence](https://niteshseram.in/).
+No entries have cleared all admission gates yet. This is a review branch, not a launch-ready directory.
 
 ## Contribute
 

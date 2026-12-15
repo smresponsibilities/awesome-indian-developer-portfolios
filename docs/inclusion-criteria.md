@@ -7,3 +7,11 @@ India affiliation must be explicitly self-stated or supported by an official ins
 ## Consent before listing
 
 Require explicit permission from the developer or authorized project maintainer before publishing a third-party entry. Record a verifiable consent reference in entry metadata, alongside qualification evidence. A public repository, open-source license or unanswered invitation is not consent. Self-submissions count when ownership is confirmed. Remove listings when permission is withdrawn. Do not merge an admission without directory-owner approval.
+
+## Editorial admission gate
+
+Permission is necessary but not sufficient. Admit only sites with a specific, demonstrable design or engineering idea worth studying. A normal résumé, generic card grid, stock landing-page template or ordinary blog is not automatically a portfolio example. A restrained, original site can qualify without animation. Reject uncredited clones and broken or misleading experiences, not a presumed method of authorship.
+
+Before opening an admission PR, capture actual desktop and mobile screenshots, inspect layout, type, composition and responsive hierarchy, and exercise navigation and the defining interaction. Check keyboard access, reduced-motion behavior where applicable, content legibility and errors. Record what was tested, the version or review date, limitations and public evidence. Inspect the evidence visually; HTTP 200 and no overflow alone do not pass this gate. Independent showcase recognition is a discovery signal, never a substitute for the current live-site review.
+
+Keep unreviewed leads out of the active catalog. Preserve consent separately when a site is held back. No public disparagement of creators, and no numerical rating without documented review evidence. Directory-owner approval is required after visual and consent review.
