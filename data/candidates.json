@@ -136,5 +136,11 @@
     "status": "under-review",
     "reason": "Self-stated India affiliation. Portfolio includes production game systems, live multiplayer infrastructure, documented debugging case studies, videos and physical interactive installations. Primary page reviewed 2026-12-16; verify linked case studies, original work, mobile usability and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://tharun-portfolio.vercel.app/",
+    "status": "under-review",
+    "reason": "Self-stated Hyderabad game developer; original SkateMania Unity WebGL prototype, shader and VR engineering case studies, playable project links. Current readable page differs from earlier indexed creative design; verify current visual quality, game originality, actual desktop/mobile performance and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
