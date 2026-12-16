@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import os
+import socket
 from pathlib import Path
 
 VIEWS = [(1440, 900), (390, 844)]
@@ -18,8 +19,15 @@ article{min-width:0;padding:16px;background:white;border:1px solid #888}
 
 
 def run(output):
-    if set(os.listdir("/sys/class/net")) - {"lo"}:
-        raise RuntimeError("Visual test requires isolated network namespace")
+    # sysfs can reflect the host namespace when its mount is inherited.
+    # Socket ioctl enumerates interfaces in the actual process namespace.
+    interfaces = {name for _, name in socket.if_nameindex()}
+    host_namespace = os.environ.get("HOST_NET_NAMESPACE")
+    current_namespace = os.readlink("/proc/self/ns/net")
+    if (interfaces != {"lo"} or not host_namespace or current_namespace == host_namespace
+            or os.geteuid() == 0):
+        raise RuntimeError("Visual test requires a distinct unprivileged loopback-only namespace")
+    print("Verified loopback-only isolated namespace and non-root UID", flush=True)
     from playwright.sync_api import sync_playwright
     output.mkdir(parents=True, exist_ok=True)
     results = []
