@@ -44,7 +44,7 @@
   {
     "url": "https://harshdayal.dev/",
     "status": "under-review",
-    "reason": "Previously shortlisted by directory owner; Separate immersive and minimal portfolio views. Consent requested in https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/16; not yet certified. Recheck response, affiliation and desktop/mobile behavior before admission.",
+    "reason": "Creator @Kaos599 explicitly approved a listing in https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/16#issuecomment-7757346329. Portfolio features separate immersive and minimal views. Consent gate cleared; desktop 1440px and mobile 390px screenshots, interactions, accessibility, visual originality and India-affiliation evidence still require documented review before promotion to data/entries.json. No browser review performed in this change.",
     "checked_on": "2026-12-16"
   },
   {
