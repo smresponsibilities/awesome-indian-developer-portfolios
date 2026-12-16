@@ -44,13 +44,13 @@
   {
     "url": "https://harshdayal.dev/",
     "status": "under-review",
-    "reason": "Creator @Kaos599 explicitly approved a listing in https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/16#issuecomment-7757346329. Portfolio features separate immersive and minimal views. Consent gate cleared; desktop 1440px and mobile 390px screenshots, interactions, accessibility, visual originality and India-affiliation evidence still require documented review before promotion to data/entries.json. No browser review performed in this change.",
+    "reason": "Creator @Kaos599 explicitly approved listing in issue #16: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/16#issuecomment-7757346329. Consent is satisfied. Separate immersive and minimal views are the proposed design reference. Remaining before catalog admission: documented India-affiliation evidence and the repository's desktop/mobile visual, accessibility and interaction gate. This GitHub-only update does not claim those checks were performed.",
     "checked_on": "2026-12-16"
   },
   {
     "url": "https://coolestdesigner.com/",
     "status": "under-review",
-    "reason": "Previously shortlisted by directory owner; String concept; mobile clipping reported. Consent requested in https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/17; not yet certified. Recheck response, affiliation and desktop/mobile behavior before admission.",
+    "reason": "Creator Sri Nikhil approved inclusion by email (previously verified) and the issue thread records the follow-up: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/17. Consent is satisfied; do not request it again. The string concept is the proposed design reference. Mobile clipping was reported; desktop/mobile visual and interaction review plus an accurate status of the clipping issue remain before catalog admission.",
     "checked_on": "2026-12-16"
   },
   {
@@ -165,6 +165,24 @@
     "url": "https://mousham.design/",
     "status": "under-review",
     "reason": "Motion-led Three.js/GSAP portfolio discovery; live URL resolved but yielded no readable text on 2026-12-16. Creator showreel https://www.youtube.com/watch?v=V1S5cP2i1wE describes scroll-controlled 3D experience; self-reported India affiliation at https://in.linkedin.com/in/mousham-dev. Claimed Awwwards honorable mention not independently verified. Check actual desktop/mobile rendering, collaborators/credits, navigation, motion accessibility and consent before editorial shortlist.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://niteshseram.in/",
+    "status": "under-review",
+    "reason": "Creator @niteshseram explicitly approved inclusion with “Go ahead” in issue #2: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/2#issuecomment-7736456067. Consent is satisfied; no reapproval needed. Candidate was previously described as a Next.js site with MDX technical articles. Before catalog admission, record verified India affiliation and complete the required 1440px desktop / 390px mobile visual, accessibility and interaction review. This GitHub-only PR does not claim those checks.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://rolan-rnr.netlify.app/",
+    "status": "under-review",
+    "reason": "Creator @rolan-r-n-r explicitly approved inclusion in issue #3: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/3#issuecomment-7739018557. Consent is satisfied; no reapproval needed. Candidate was previously noted for project case studies. Before catalog admission, record verified India affiliation and complete the required desktop/mobile visual, accessibility and interaction review. This GitHub-only PR does not claim those checks.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://ronitgupta138.github.io/",
+    "status": "under-review",
+    "reason": "Creator @ronitgupta138 explicitly approved inclusion and confirmed this preferred URL in issue #4: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/4#issuecomment-7738572554. Consent is satisfied; no reapproval needed. Candidate was previously noted for systems engineering portfolio and algorithm demos. Before catalog admission, record verified India affiliation and complete the required desktop/mobile visual, accessibility and interaction review. This GitHub-only PR does not claim those checks.",
     "checked_on": "2026-12-16"
   }
 ]
