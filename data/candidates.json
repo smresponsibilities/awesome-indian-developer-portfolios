@@ -124,5 +124,11 @@
     "status": "under-review",
     "reason": "Playable platformer portfolio with keyboard, gamepad and touch controls, world map, skill tree, and a conventional read-only alternative. Live page content observed 2026-12-16; developer self-states Kochi, India affiliation at https://github.com/iydebu. Verify game mechanics, desktop/mobile rendering, original assets, accessibility and consent; no feedback or contact submitted.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://abhaysharma107.in/",
+    "status": "under-review",
+    "reason": "Live website self-states Gurugram, India; interactive Three.js solar system using NASA orbital data, companies as planets and deliverables as moons, with text fallback. Profile https://github.com/abhaysharma107 documents implementation. Verify actual desktop/mobile rendering, controls, originality and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
