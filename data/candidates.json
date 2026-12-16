@@ -82,5 +82,11 @@
     "status": "under-review",
     "reason": "Self-stated Bengaluru multimedia developer; Hometown Island interactive Three.js/WebGL portfolio. Confirm technical authorship, desktop/mobile behavior and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://builtbynishant.dev/",
+    "status": "under-review",
+    "reason": "Author profile https://github.com/NishantJLU explicitly states Bhopal, India and describes CRT terminal interface with telemetry. Website inaccessible during web review; verify actual rendering, original implementation and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
