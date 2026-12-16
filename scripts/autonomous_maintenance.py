@@ -16,6 +16,7 @@ from check_links import public_endpoint, PinnedHTTPS
 from validate import ROOT, load, validate
 from review_freshness import review
 from maintenance_adapters import adapter, parse_metadata
+from maintenance_portfolio_structure import parse_structure
 from maintenance_candidates import inspect_candidates
 
 REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
@@ -141,7 +142,8 @@ class Monitor:
                 return {"state": "unavailable", "http": status}, None
         if adapter_kind:
             try:
-                value = parse_metadata(adapter_kind, json.loads(body))
+                value = (parse_structure(url, body) if adapter_kind == "portfolio-structure"
+                         else parse_metadata(adapter_kind, json.loads(body)))
                 digest = hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
                 state = "baseline" if not old.get("digest") else (
                     "unchanged" if old["digest"] == digest else "changed-review")
@@ -216,6 +218,8 @@ def build_report(entries, candidates, config, monitor, today, mode, own_repo):
         for url in rotate(urls, MAX_SOURCES, today, cadence=7):
             sources[url], _ = monitor.get(url)
         endpoints = {item for url in urls if (item := adapter(url))}
+        if config["kind"] == "portfolios":
+            endpoints.update(("portfolio-structure", e["url"]) for e in entries)
         for kind, endpoint in rotate(endpoints, 30, today, cadence=7):
             r, data = monitor.get(endpoint, adapter_kind=kind)
             registries[endpoint] = dict(r, kind=kind, metadata=data)
@@ -265,6 +269,11 @@ def main():
         ):
             result, data = monitor.get(url, adapter_kind=kind)
             report["live_probes"][kind] = dict(result, metadata=data)
+        if config["kind"] == "portfolios":
+            url = "https://shivammahajan.com/"
+            result, data = monitor.get(url, adapter_kind="portfolio-structure")
+            report["optional_structure_probe"] = dict(result, metadata=data)
+            print("Portfolio structure probe", result["state"], result.get("http"))
         for kind, result in report["live_probes"].items():
             print("Live probe", kind, result["state"], result.get("http"))
     report["catalog_sha256"] = hashlib.sha256((ROOT / "data/entries.json").read_bytes()).hexdigest()

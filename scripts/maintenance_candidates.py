@@ -70,6 +70,8 @@ def inspect_candidates(entries, candidates, config, monitor, today, mode, repo_k
             for u in rotate(urls, 20, today, cadence=7):
                 sources[u], _ = monitor.get(u)
             endpoints = {item for u in urls if (item := adapter(u))}
+            if kind == "portfolios":
+                endpoints.update(("portfolio-structure", u) for u in urls)
             for adapter_kind, endpoint in rotate(endpoints, 10, today, cadence=7):
                 result, data = monitor.get(endpoint, adapter_kind=adapter_kind)
                 registries[endpoint] = dict(result, kind=adapter_kind, metadata=data)
