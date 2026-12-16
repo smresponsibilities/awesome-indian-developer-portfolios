@@ -58,5 +58,17 @@
     "status": "under-review",
     "reason": "Previously shortlisted by directory owner; Presentation of work. Consent requested in https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/18; not yet certified. Recheck response, affiliation and desktop/mobile behavior before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://portfolio-rho-topaz-52.vercel.app/",
+    "status": "under-review",
+    "reason": "Nischint Singh: self-described Mumbai creative developer; project gallery documents GSAP/Lenis and motion work. Inspect actual desktop/mobile interaction, original work and consent before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://omshah.in/",
+    "status": "under-review",
+    "reason": "Om Shah: motion and editorial portfolio with linked client sites and explicit custom-coded work. India affiliation not yet established by self-stated or institutional evidence; desktop/mobile rendering and consent outstanding.",
+    "checked_on": "2026-12-16"
   }
 ]
