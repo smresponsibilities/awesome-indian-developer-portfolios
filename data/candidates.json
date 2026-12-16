@@ -58,5 +58,95 @@
     "status": "under-review",
     "reason": "Previously shortlisted by directory owner; Presentation of work. Consent requested in https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/18; not yet certified. Recheck response, affiliation and desktop/mobile behavior before admission.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://portfolio-rho-topaz-52.vercel.app/",
+    "status": "under-review",
+    "reason": "Nischint Singh: self-described Mumbai creative developer; project gallery documents GSAP/Lenis and motion work. Inspect actual desktop/mobile interaction, original work and consent before admission.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://omshah.in/",
+    "status": "under-review",
+    "reason": "Om Shah: motion and editorial portfolio with linked client sites and explicit custom-coded work. India affiliation not yet established by self-stated or institutional evidence; desktop/mobile rendering and consent outstanding.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://roshanh.dev/",
+    "status": "under-review",
+    "reason": "Self-stated Bengaluru web/game developer; portfolio presents Unity and WebGL projects. Inspect actual interactions, mobile performance, originality and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://danielprithvi.in/",
+    "status": "under-review",
+    "reason": "Self-stated Bengaluru multimedia developer; Hometown Island interactive Three.js/WebGL portfolio. Confirm technical authorship, desktop/mobile behavior and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://builtbynishant.dev/",
+    "status": "under-review",
+    "reason": "Author profile https://github.com/NishantJLU explicitly states Bhopal, India and describes CRT terminal interface with telemetry. Website inaccessible during web review; verify actual rendering, original implementation and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://ashismagic-portfolio.vercel.app/",
+    "status": "under-review",
+    "reason": "Self-stated creative developer from Kaithal, Haryana; selected work includes SlideMania with 120 levels, and project case-study structure. Verify original implementation, actual interactions and mobile performance; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://ravindrassk.com/portfolio",
+    "status": "under-review",
+    "reason": "Research-led portfolio with linked Neural Space interactive 3D variant https://3d.ravindrassk.com/ and custom GLSL/15 theme system; portfolio self-documents IIT Bombay research internship. Verify institutional affiliation independently, authorship, live desktop/mobile interaction and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://my-portfolio-nu-swart-61.vercel.app/",
+    "status": "under-review",
+    "reason": "Mohammad Adnan, self-stated Noida, India in source README https://github.com/mdadnan5/my_portfolio. React terminal commands, animated background and responsive sections documented. Lower-priority until distinctive originality, live desktop/mobile rendering and consent verified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://portfoliotejapriyan.vercel.app/",
+    "status": "under-review",
+    "reason": "Self-stated India in https://github.com/TejaPriyan; linked 3D portfolio plus creative coding projects (kinetic typography, interactive house tour). Originality, live rendering, mobile behavior and performance not verified; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.idrisvohra.me/",
+    "status": "under-review",
+    "reason": "Search index identifies developer as based in India and describes Three.js/R3F/GLSL and Next.js portfolio. Direct website fetch failed; retain as unverified lead only, inspect live desktop/mobile behavior, authorship and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://iydebu.com/",
+    "status": "under-review",
+    "reason": "Playable platformer portfolio with keyboard, gamepad and touch controls, world map, skill tree, and a conventional read-only alternative. Live page content observed 2026-12-16; developer self-states Kochi, India affiliation at https://github.com/iydebu. Verify game mechanics, desktop/mobile rendering, original assets, accessibility and consent; no feedback or contact submitted.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://abhaysharma107.in/",
+    "status": "under-review",
+    "reason": "Live website self-states Gurugram, India; interactive Three.js solar system using NASA orbital data, companies as planets and deliverables as moons, with text fallback. Profile https://github.com/abhaysharma107 documents implementation. Verify actual desktop/mobile rendering, controls, originality and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://work.ritwiksharma.com/",
+    "status": "under-review",
+    "reason": "Self-stated India affiliation. Portfolio includes production game systems, live multiplayer infrastructure, documented debugging case studies, videos and physical interactive installations. Primary page reviewed 2026-12-16; verify linked case studies, original work, mobile usability and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://tharun-portfolio.vercel.app/",
+    "status": "under-review",
+    "reason": "Self-stated Hyderabad game developer; original SkateMania Unity WebGL prototype, shader and VR engineering case studies, playable project links. Current readable page differs from earlier indexed creative design; verify current visual quality, game originality, actual desktop/mobile performance and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://bindo56.github.io/",
+    "status": "under-review",
+    "reason": "System Zero interactive portfolio by Saurabh Kundalwal, self-stated Mumbai affiliation and game/technical art case studies https://github.com/Bindo56. Portfolio URL resolved but no readable text extracted on 2026-12-16. Hold pending actual browser rendering, interaction, original work, mobile usability and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
