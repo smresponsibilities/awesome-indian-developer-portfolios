@@ -112,5 +112,11 @@
     "status": "under-review",
     "reason": "Self-stated India in https://github.com/TejaPriyan; linked 3D portfolio plus creative coding projects (kinetic typography, interactive house tour). Originality, live rendering, mobile behavior and performance not verified; consent pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.idrisvohra.me/",
+    "status": "under-review",
+    "reason": "Search index identifies developer as based in India and describes Three.js/R3F/GLSL and Next.js portfolio. Direct website fetch failed; retain as unverified lead only, inspect live desktop/mobile behavior, authorship and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
