@@ -100,5 +100,11 @@
     "status": "under-review",
     "reason": "Research-led portfolio with linked Neural Space interactive 3D variant https://3d.ravindrassk.com/ and custom GLSL/15 theme system; portfolio self-documents IIT Bombay research internship. Verify institutional affiliation independently, authorship, live desktop/mobile interaction and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://my-portfolio-nu-swart-61.vercel.app/",
+    "status": "under-review",
+    "reason": "Mohammad Adnan, self-stated Noida, India in source README https://github.com/mdadnan5/my_portfolio. React terminal commands, animated background and responsive sections documented. Lower-priority until distinctive originality, live desktop/mobile rendering and consent verified.",
+    "checked_on": "2026-12-16"
   }
 ]
