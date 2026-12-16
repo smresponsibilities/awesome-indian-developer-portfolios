@@ -106,5 +106,11 @@
     "status": "under-review",
     "reason": "Mohammad Adnan, self-stated Noida, India in source README https://github.com/mdadnan5/my_portfolio. React terminal commands, animated background and responsive sections documented. Lower-priority until distinctive originality, live desktop/mobile rendering and consent verified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://portfoliotejapriyan.vercel.app/",
+    "status": "under-review",
+    "reason": "Self-stated India in https://github.com/TejaPriyan; linked 3D portfolio plus creative coding projects (kinetic typography, interactive house tour). Originality, live rendering, mobile behavior and performance not verified; consent pending.",
+    "checked_on": "2026-12-16"
   }
 ]
