@@ -88,5 +88,17 @@
     "status": "under-review",
     "reason": "Author profile https://github.com/NishantJLU explicitly states Bhopal, India and describes CRT terminal interface with telemetry. Website inaccessible during web review; verify actual rendering, original implementation and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://ashismagic-portfolio.vercel.app/",
+    "status": "under-review",
+    "reason": "Self-stated creative developer from Kaithal, Haryana; selected work includes SlideMania with 120 levels, and project case-study structure. Verify original implementation, actual interactions and mobile performance; consent pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://ravindrassk.com/portfolio",
+    "status": "under-review",
+    "reason": "Research-led portfolio with linked Neural Space interactive 3D variant https://3d.ravindrassk.com/ and custom GLSL/15 theme system; portfolio self-documents IIT Bombay research internship. Verify institutional affiliation independently, authorship, live desktop/mobile interaction and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
