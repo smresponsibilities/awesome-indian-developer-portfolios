@@ -70,5 +70,17 @@
     "status": "under-review",
     "reason": "Om Shah: motion and editorial portfolio with linked client sites and explicit custom-coded work. India affiliation not yet established by self-stated or institutional evidence; desktop/mobile rendering and consent outstanding.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://roshanh.dev/",
+    "status": "under-review",
+    "reason": "Self-stated Bengaluru web/game developer; portfolio presents Unity and WebGL projects. Inspect actual interactions, mobile performance, originality and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://danielprithvi.in/",
+    "status": "under-review",
+    "reason": "Self-stated Bengaluru multimedia developer; Hometown Island interactive Three.js/WebGL portfolio. Confirm technical authorship, desktop/mobile behavior and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
