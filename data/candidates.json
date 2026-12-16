@@ -118,5 +118,11 @@
     "status": "under-review",
     "reason": "Search index identifies developer as based in India and describes Three.js/R3F/GLSL and Next.js portfolio. Direct website fetch failed; retain as unverified lead only, inspect live desktop/mobile behavior, authorship and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://iydebu.com/",
+    "status": "under-review",
+    "reason": "Playable platformer portfolio with keyboard, gamepad and touch controls, world map, skill tree, and a conventional read-only alternative. Live page content observed 2026-12-16; developer self-states Kochi, India affiliation at https://github.com/iydebu. Verify game mechanics, desktop/mobile rendering, original assets, accessibility and consent; no feedback or contact submitted.",
+    "checked_on": "2026-12-16"
   }
 ]
