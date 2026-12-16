@@ -148,5 +148,23 @@
     "status": "under-review",
     "reason": "System Zero interactive portfolio by Saurabh Kundalwal, self-stated Mumbai affiliation and game/technical art case studies https://github.com/Bindo56. Portfolio URL resolved but no readable text extracted on 2026-12-16. Hold pending actual browser rendering, interaction, original work, mobile usability and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://akashpawara.com/",
+    "status": "under-review",
+    "reason": "Live page text retrieved 2026-12-16 explicitly states Mumbai, India. Portfolio presents a staged multi-agent mission-control build sequence with modular navigation and a skills graph. Current case studies module is marked coming soon. Earlier indexed systems-lab description may refer to a previous version; do not assume it remains available. Verify actual desktop/mobile rendering, interaction, keyboard navigation, reduced motion, originality and consent.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://yashh.in/",
+    "status": "under-review",
+    "reason": "Live 2026 portfolio text explicitly states India. Distinct interaction lab allows visitors to assemble a poster from selectable shapes and colors; separate mini-game arcade and motion-driven portfolio sections documented in page content. Verify actual canvas controls, keyboard/touch equivalence, responsive visual hierarchy, originality, performance and consent; no live interaction tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://mousham.design/",
+    "status": "under-review",
+    "reason": "Motion-led Three.js/GSAP portfolio discovery; live URL resolved but yielded no readable text on 2026-12-16. Creator showreel https://www.youtube.com/watch?v=V1S5cP2i1wE describes scroll-controlled 3D experience; self-reported India affiliation at https://in.linkedin.com/in/mousham-dev. Claimed Awwwards honorable mention not independently verified. Check actual desktop/mobile rendering, collaborators/credits, navigation, motion accessibility and consent before editorial shortlist.",
+    "checked_on": "2026-12-16"
   }
 ]
