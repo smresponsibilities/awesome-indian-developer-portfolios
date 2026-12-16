@@ -142,5 +142,11 @@
     "status": "under-review",
     "reason": "Self-stated Hyderabad game developer; original SkateMania Unity WebGL prototype, shader and VR engineering case studies, playable project links. Current readable page differs from earlier indexed creative design; verify current visual quality, game originality, actual desktop/mobile performance and consent.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://bindo56.github.io/",
+    "status": "under-review",
+    "reason": "System Zero interactive portfolio by Saurabh Kundalwal, self-stated Mumbai affiliation and game/technical art case studies https://github.com/Bindo56. Portfolio URL resolved but no readable text extracted on 2026-12-16. Hold pending actual browser rendering, interaction, original work, mobile usability and consent.",
+    "checked_on": "2026-12-16"
   }
 ]
