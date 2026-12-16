@@ -1,0 +1,38 @@
+name: Isolated portfolio visual rehearsal
+on:
+  push:
+    branches: ['feat/autonomous-maintenance']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install version-pinned browser test dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/visual-venv"
+          "$RUNNER_TEMP/visual-venv/bin/python" -m pip install --no-deps --only-binary=:all: playwright==1.57.0 greenlet==3.2.4 pyee==13.0.0 typing-extensions==4.15.0
+          "$RUNNER_TEMP/visual-venv/bin/python" -m pip check
+      - name: Run unprivileged Chromium in a separate network namespace
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/visual-evidence"
+          sudo unshare --net -- bash -c '
+            set -euo pipefail
+            ip link set lo up
+            exec runuser -u "$1" -- env -i HOME="$2" PATH=/usr/bin:/bin \
+              "$3" "$4" --output "$5"
+          ' _ "$(id -un)" "$HOME" "$RUNNER_TEMP/visual-venv/bin/python" \
+              "$GITHUB_WORKSPACE/scripts/portfolio_visual_rehearsal.py" "$RUNNER_TEMP/visual-evidence"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: synthetic-visual-regression
+          path: ${{ runner.temp }}/visual-evidence
+          retention-days: 7
+          if-no-files-found: error
