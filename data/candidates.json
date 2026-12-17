@@ -38,8 +38,8 @@
   {
     "url": "https://ameen-abdullah.dev/",
     "status": "under-review",
-    "reason": "Creator @Ameen-Abdullah explicitly said they are happy for the portfolio to be included in issue #15. Proposed text was shared before opening an admission PR as requested: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/15#issuecomment-7766845399. Consent is recorded; listing remains in the research queue pending the requested wording review and the repository's independent India-affiliation and desktop/mobile visual, accessibility and interaction gates. No fresh consent requested and no catalog admission claimed.",
-    "checked_on": "2026-12-16"
+    "reason": "Creator @Ameen-Abdullah approved inclusion and corrected the description: “Cinematic WebGPU portfolio with WebGL fallback and an experimental lab, using interactive 3D presentation to showcase the developer’s work.” Evidence: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/15#issuecomment-7795178859 and correction acknowledgement https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/15#issuecomment-7803203485. Consent and wording confirmed; remains under review until independent India affiliation and desktop/mobile visual, accessibility and interaction gates are documented. Do not claim admission.",
+    "checked_on": "2026-12-17"
   },
   {
     "url": "https://harshdayal.dev/",
