@@ -208,5 +208,17 @@
     "status": "under-review",
     "reason": "Public GitHub profile self-identifies Hyderabad, India and links this portfolio. Candidate discovered 2026-12-19; source fetch was unavailable during this pass, so live/source implementation, visual quality, accessibility and explicit creator consent all remain required before admission.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://amananku26.github.io/",
+    "status": "under-review",
+    "reason": "Next.js portfolio tied to a profile that explicitly self-identifies Bengaluru, India. Repository package metadata confirms a maintained Next.js/React implementation with responsive/animation/image tooling and GitHub Pages deployment; the profile links it as the author's portfolio and documents concrete frontend/accessibility/performance work. Verify current rendered site, originality of visual assets/content, accessibility and project/impact claims before final approval.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://alokprateek.in/",
+    "status": "under-review",
+    "reason": "Hand-built static portfolio whose repository README and page metadata explicitly identify the author as from Delhi, India. Source contains separate portfolio, experiments, printable CSS-grid CV, graphic-design and blog surfaces, custom responsive styling, PWA/service-worker support and documented known bugs rather than a generic template-only README. Verify the current custom-domain deployment, third-party asset licenses, mobile/search bugs and current ownership before approval.",
+    "checked_on": "2026-12-19"
   }
 ]
