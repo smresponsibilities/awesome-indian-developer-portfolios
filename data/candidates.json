@@ -184,5 +184,29 @@
     "status": "under-review",
     "reason": "Creator @ronitgupta138 explicitly approved inclusion and confirmed this preferred URL in issue #4: https://github.com/smresponsibilities/awesome-indian-developer-portfolios/issues/4#issuecomment-7738572554. Consent is satisfied; no reapproval needed. Candidate was previously noted for systems engineering portfolio and algorithm demos. Before catalog admission, record verified India affiliation and complete the required desktop/mobile visual, accessibility and interaction review. This GitHub-only PR does not claim those checks.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://sanjeevveerapandian.github.io/Sanjeev_Dev_Portfolio_2026/",
+    "status": "under-review",
+    "reason": "Source repository self-identifies the developer in Chennai, India and documents a static Next.js portfolio with working terminal commands, keyboard command palette, project architecture/outcome views, printable resume route, skip link and responsive 360–1920px layout. Verify the live desktop/mobile rendering, accessibility/interactions, factual project claims and explicit creator consent before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://sreelekha-22.github.io/Sreelekha-Full-Stack-Developer-Portfolio/",
+    "status": "under-review",
+    "reason": "Source README self-identifies Hyderabad, Telangana, India and presents a substantive full-stack portfolio with project architecture/details across Java/Spring/Kafka, Python/LLM and ML work. Verify live URL/rendering, mobile/desktop accessibility, linked project claims and explicit creator consent before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://keshavprash.github.io/Keshav-Dev/",
+    "status": "under-review",
+    "reason": "Source README self-identifies Jaipur, India and documents a hand-written static developer portfolio with responsive layouts, project case studies/galleries, dark/light theme, keyboard/touch navigation, reduced-motion support, SEO metadata and GitHub Pages deployment. Verify live visual/accessibility behavior, inquiry-form privacy, project claims and explicit creator consent before admission.",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://vedant01111.github.io/Portfolio/",
+    "status": "under-review",
+    "reason": "Public GitHub profile self-identifies Hyderabad, India and links this portfolio. Candidate discovered 2026-12-19; source fetch was unavailable during this pass, so live/source implementation, visual quality, accessibility and explicit creator consent all remain required before admission.",
+    "checked_on": "2026-12-19"
   }
 ]
